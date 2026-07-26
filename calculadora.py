@@ -10,6 +10,26 @@ st.set_page_config(
     layout="centered"
 )
 
+st.markdown("""
+<style>
+#MainMenu {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+[data-testid="stStatusWidget"] {
+    display: none;
+}
+</style>
+""", unsafe_allow_html=True)
+
 # =========================
 # CARGAR CSS
 # =========================
